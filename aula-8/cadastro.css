@@ -1,0 +1,52 @@
+label {
+    display: inline-block;
+    margin: 5px 0 0;
+}
+
+
+.row {
+    margin: 10px;
+    display: block;
+}
+
+.right {
+    margin-top: 15px
+}
+
+.box {
+    width: 300px
+}
+
+    .box button {
+        width: 100%
+    }
+
+
+
+.input-field {
+    width: 280px
+}
+
+/*desktop*/
+@media only screen and (min-width: 768px) {
+
+
+    .row {
+        margin: 18px 0;
+        display: flex;
+    }
+
+    .box {
+        width: 720px
+    }
+
+    .input-field {
+        width: 340px;
+    }
+
+
+
+    .left {
+        margin-right: 40px
+    }
+}

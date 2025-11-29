@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Pessoas</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Pessoas</h1>
+
+
+            <label for="txtQuantidadePessoas">Informe quantidade de pessoas:</label>
+
+            <input type="number" id="txtQuantidadePessoas">
+
+            <label for="txtNome">Digite o nome da pessoa:</label>
+
+            <input type="text" id="txtNome">
+
+            <label for="txtIdade">Informe a idade da pessoa:</label>
+
+            <input type="number" id="txtIdade">
+
+
+
+            <button onclick="botao_click()">Armazenar</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        var nomes = [];
+        var idades = [];
+
+        function botao_click() {
+
+            //caixas de texto.
+            var txtQuantidadePessoas = document.getElementById("txtQuantidadePessoas");
+
+            var txtNome = document.getElementById("txtNome");
+
+            var txtIdade = document.getElementById("txtIdade");
+
+            //quantidade de pessoas numericas.
+            var quantidadePessoas = parseInt(txtQuantidadePessoas.value);
+
+            //quantidade de nomes digitados for menor que o máximo de quantidade pessoas que for informado  armazenado as informações.
+            if (nomes.length < quantidadePessoas) {
+
+                //nome é texto não precisa converter para númerico, idade e número então precisa converter.
+                var nome = txtNome.value;
+                var idade = parseInt(txtIdade.value);
+
+                //adiciona o nome é a idade dentro do vetor
+                nomes.push(nome);
+                idades.push(idade);
+
+                //limpar as caixas de texto
+                txtIdade.value = "";
+                txtNome.value = "";
+
+                //bota o cursor emcima do nome para digitar novamente
+                txtNome.focus();
+
+            }
+
+            //
+            if (nomes.length == quantidadePessoas) {
+
+                var maiorIdade;
+                var posicaoMaiorIdade;
+
+                for (var i = 0; i < idades.length; i++) {
+
+                    var idade = idades[i];
+
+                    if (maiorIdade == undefined || idade > maiorIdade) {
+                        maiorIdade = idade;
+                        posicaoMaiorIdade = i;
+                    }
+
+                }
+
+                var nomePessoaMaisVelha = nomes[posicaoMaiorIdade];
+
+                alert("A pessoa mais velha é: " + nomePessoaMaisVelha);
+
+                txtIdade.value = "";
+                txtNome.value = "";
+                txtQuantidadePessoas.value = "";
+
+                //limpar os array
+                nomes = [];
+                idade = [];
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Clientes</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Clientes</h1>
+
+          
+
+            <button onclick="botao_click()">Exibir clientes</button>
+
+      </div>
+    </div>
+
+    <script>
+
+        //começa no 0 e vai até 5 nomes. com o 0 e total de 6.
+        var clientes = ["Roberto", "Adriana", "José", "Lucas", "Felipe", "Eduardo"];
+
+        function botao_click() {
+
+            //A variavel i, começa no zero. Depois i e menor que 6 pq o array é 6 posições. depois incrementa 1 no i++
+            //que passa de 0 para 1 e assim por diante.
+            for (var i = 0; i < clientes.length; i++) {
+
+                //vai exibir cliente na posição 0 que é aonde começa.
+                var cliente = clientes[i];
+
+                alert(cliente);
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Media</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Media</h1>
+
+            <p>Informe dois numeros abaixo para calcular a media entre eles.</p>
+
+            <label for="txtCaixaDeTexto">Numero 1 :</label><input type="number" id="caixaDeTexto1">
+
+            <label for="txtCaixaDeTexto">Numero 2 :</label><input type="number" id="caixaDeTexto2">
+
+            <label for="txtCaixaDeTexto">Numero 3:</label><input type="number" id="caixaDeTexto3">
+
+
+            <button onclick="botao_click()">Botão</button>
+
+        </div
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            //você irá programar aqui!
+
+            var caixa1 = document.getElementById("caixaDeTexto1").value;
+
+            var numero1 = parseFloat(caixa1);
+
+            var caixa2 = document.getElementById("caixaDeTexto2").value;
+
+            var numero2 = parseFloat(caixa2);
+
+            var caixa3 = document.getElementById("caixaDeTexto3").value;
+
+            var numero3 = parseFloat(caixa3);
+
+            var soma = numero1 + numero2 + numero3
+
+            var media = soma / 3;
+
+            var mensagem = "A media é " + media;
+
+            alert(mensagem);
+        }
+
+    </script>
+
+</body>
+</html>

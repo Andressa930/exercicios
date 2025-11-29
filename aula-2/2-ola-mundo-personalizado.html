@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Olá Mundo Personalizado</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Olá Mundo Personalizado</h1>
+
+            <p>Informe seu nome abaixo para que o programa diga olá para você</p>
+
+            <label for="txtCaixaDeTexto">Seu Nome:</label>
+            
+            <input type="text" id="txtCaixaDeTexto">
+
+            <button onclick="botao_click()">Botão</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            //você irá programar aqui!
+
+            var nomeDigitado = document.getElementById("txtCaixaDeTexto").value;
+
+            var mensagemOláMundo = "Olá Mundo " + nomeDigitado;
+
+            alert(mensagemOláMundo);
+
+        }
+
+    </script>
+
+</body>
+</html>
